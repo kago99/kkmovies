@@ -1,6 +1,6 @@
 {
-    "name": "pknetflix",
-    "short_name": "pknetflix",
+    "name": "kkmovies",
+    "short_name": "kkmovies",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

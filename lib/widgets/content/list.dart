@@ -1,8 +1,8 @@
 import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
-import 'package:pknetflix/data/entry.dart';
-import 'package:pknetflix/providers/entry.dart';
+import 'package:kkmovies/data/entry.dart';
+import 'package:kkmovies/providers/entry.dart';
 import 'package:provider/provider.dart';
 
 import '../../screens/details.dart';

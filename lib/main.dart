@@ -1,9 +1,8 @@
-
 import 'package:flutter/material.dart';
-import 'package:pknetflix/providers/entry.dart';
-import 'package:pknetflix/providers/watchlist.dart';
-import 'package:pknetflix/screens/navigation.dart';
-import 'package:pknetflix/screens/onboarding.dart';
+import 'package:kkmovies/providers/entry.dart';
+import 'package:kkmovies/providers/watchlist.dart';
+import 'package:kkmovies/screens/navigation.dart';
+import 'package:kkmovies/screens/onboarding.dart';
 import 'package:provider/provider.dart';
 
 import 'providers/account.dart';
@@ -29,7 +28,7 @@ class Main extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'PkNetflix',
+      title: 'Netflix',
       theme: ThemeData(
         scaffoldBackgroundColor: Colors.black,
         primarySwatch: Colors.blue,

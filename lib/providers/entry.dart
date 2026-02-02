@@ -4,8 +4,8 @@ import 'dart:typed_data';
 import 'package:appwrite/appwrite.dart';
 
 import 'package:flutter/material.dart';
-import 'package:pknetflix/api/client.dart';
-import 'package:pknetflix/data/entry.dart';
+import 'package:kkmovies/api/client.dart';
+import 'package:kkmovies/data/entry.dart';
 
 class EntryProvider extends ChangeNotifier {
   Map<String, Uint8List> _imageCache = {};

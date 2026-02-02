@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:pknetflix/providers/entry.dart';
+import 'package:kkmovies/providers/entry.dart';
 import 'package:provider/provider.dart';
 
 import '../widgets/content/bar.dart';

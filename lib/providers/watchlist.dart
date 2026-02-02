@@ -4,7 +4,7 @@ import 'package:appwrite/appwrite.dart';
 import 'package:appwrite/models.dart';
 
 import 'package:flutter/material.dart';
-import 'package:pknetflix/data/entry.dart';
+import 'package:kkmovies/data/entry.dart';
 
 import '../api/client.dart';
 

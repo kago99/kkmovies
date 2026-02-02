@@ -6,7 +6,7 @@ class ApiClient {
 
     client
         .setEndpoint('http://localhost/v1')
-        .setProject('pknetflix')
+        .setProject('kkmovies')
         .setSelfSigned();
 
     return client;

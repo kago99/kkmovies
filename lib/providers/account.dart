@@ -2,8 +2,8 @@ import 'dart:convert';
 
 import 'package:appwrite/models.dart';
 import 'package:flutter/material.dart';
-import 'package:pknetflix/api/client.dart';
-import 'package:pknetflix/data/store.dart';
+import 'package:kkmovies/api/client.dart';
+import 'package:kkmovies/data/store.dart';
 
 class AccountProvider extends ChangeNotifier {
   User? _current;

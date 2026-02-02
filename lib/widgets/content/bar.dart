@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:pknetflix/assets.dart';
+import 'package:kkmovies/assets.dart';
 
 import '../../screens/watchlist.dart';
 
